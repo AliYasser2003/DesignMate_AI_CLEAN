@@ -17,3 +17,9 @@ android/app/release/
 .DS_Store
 *.log
 *.lock
+
+# Google API keys
+android/app/google-services.json
+
+# Firebase config
+ios/Runner/GoogleService-Info.plist
